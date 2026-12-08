@@ -102,6 +102,7 @@ catalogs:
     resources:
       - "DTS JIT Access dm DB Reader SC"
       - "DTS JIT Access am DB Reader SC"
+      - "DTS JIT Access amp DB Reader SC"
       - "DTS JIT Access bar DB Reader SC"
       - "DTS JIT Access bulk-scan DB Reader SC"
       - "DTS JIT Access camunda DB Reader SC"
