@@ -397,6 +397,13 @@ catalogs:
       - "DTS DLRM Data Ingestion Admin (env:staging)"
       - "DTS DLRM Data Ingestion Admin (env:production)"
 
+  - name: "DTS TEC Data Migration"
+    description: "DTS TEC Data Migration Access"
+    published: true
+    externally_visible: false
+    resources:
+      - "DTS TEC Data Migration Admin (env:production)"
+
   - name: "DCD IDAM Group Access"
     description: "DCD IDAM Group Access"
     published: true
