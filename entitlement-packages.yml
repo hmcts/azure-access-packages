@@ -2117,6 +2117,18 @@ packages:
     resource_roles:
       - "DTS DLRM Data Ingestion Admin (env:production)"
 
+  - name: "DTS TEC Data Migration Admin (env:production)"
+    description: "Grants admin access to TEC Data Migration in Production environment"
+    catalog_name: "DTS TEC Data Migration"
+    policies:
+      - name: "self-approval-with-justification"
+        requestor_groups:
+          - "DTS TEC Data Migration Admin Eligible (env:production)"
+        approver_groups:
+          - "DTS Platform Operations"
+    resource_roles:
+      - "DTS TEC Data Migration Admin (env:production)"
+
   - name: "DCD IDAM Group Access"
     description: "Allows dcd_idam_eligible_contributor members to become members of dcd_idam group"
     catalog_name: "DCD IDAM Group Access"
